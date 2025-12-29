@@ -34,9 +34,16 @@ A high-performance web utility designed for designers and frontend engineers to 
 
 ### Usage
 
+**Option 1 - Local**
+
 1. **Upload**: Drag and drop any `.svg` file into the primary landing zone.
 2. **Review**: Check the extracted layers in the grid. Rename them if needed.
 3. **Download**: Either download individual layers in your preferred format or use the **Batch Export** button to get everything at once.
+
+**Option 2 - Hosted**
+
+1. Access https://svg-decomposer.vercel.app/ 
+2. Decompose away :)
 
 ## 📄 License
 
